@@ -1,0 +1,56 @@
+# Model files (keep source, ignore compiled)
+*.onnx
+*.pb
+*.pth
+*.h5
+*.tflite
+
+# WASM artifacts
+*.wasm
+pkg/
+target/
+
+# Build outputs
+dist/
+build/
+output/
+
+# Testing
+test-models/
+benchmark-results/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Model optimization artifacts
+*.optimized
+*.quantized
+temp/
+tmp/
+cache/
